@@ -1,0 +1,29 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+662786c7c1344de3b1b83fde74bf4e2c
+
+eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI2NjI3ODZjN2MxMzQ0ZGUzYjFiODNmZGU3NGJmNGUyYyIsIm5iZiI6MTc2MzgxNzkzNC42NzEsInN1YiI6IjY5MjFiOWNlNjYxZTI1YTdmNWRjZjViZiIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.SRee0J3merCbmOhl14N4kP-0JNUMGAwSwmJ63p8LYUk
